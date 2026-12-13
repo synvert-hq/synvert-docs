@@ -12,6 +12,7 @@ title:            Synvert
 tagline:          'syntax + convert'
 description:      'write snippet code to rewrite your source code.'
 url:              https://synvert.net
+playground_url:   https://playground.synvert.net
 
 author:
   name:           'Synvert'
@@ -23,6 +24,4 @@ plugins:
 exclude:
   - Gemfile*
   - README.md
-  - Dockerfile.prod
-  - docker-nginx.conf
   - _compress_images_cache.yml
