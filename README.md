@@ -34,6 +34,12 @@ Project settings in the Cloudflare dashboard:
 (production URLs, Cloudflare Web Analytics, checked-in images instead of
 build-time image compression).
 
+The build command must be `sh cloudflare/build.sh`, not the `jekyll build`
+default: the default skips `bundle exec` — which fails with
+`You have already activated ..., but your Gemfile requires ...` whenever the
+build image ships different gem versions than `Gemfile.lock` — and it also
+ignores `_config_cloudflare.yml`.
+
 The build image picks up Ruby from `.ruby-version` (4.0.10). If that version is
 not available in the image yet, set the `RUBY_VERSION` environment variable to
 `4.0.10` for both the Production and Preview environments.
