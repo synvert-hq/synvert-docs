@@ -22,7 +22,7 @@ Synvert::Rewriter.new 'group', 'name' do
 end
 ```
 
-For example, the `ruby/map_and_flatten_to_flat_map` snippet is using the `PARSER_PARSER`, let's rewrite it to use the `PRISM_PARSER`. If you are unfamiliar with Prism AST nodes, you can use the [Synvert Playground](https://playground.synvert.net/ruby/generate-snippet) to generate snippets with the Prism parser.
+For example, the `ruby/map_and_flatten_to_flat_map` snippet is using the `PARSER_PARSER`, let's rewrite it to use the `PRISM_PARSER`. If you are unfamiliar with Prism AST nodes, you can use the [Synvert Playground]({{ site.playground_url }}/ruby/generate-snippet) to generate snippets with the Prism parser.
 
 ```ruby
 # frozen_string_literal: true

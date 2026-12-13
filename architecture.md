@@ -111,7 +111,7 @@ Synvert VSCode extension can be downloaded [here](https://marketplace.visualstud
 
 ## Synvert Web (Playground)
 
-[Synvert Playground](https://playground.synvert.net/){:target="_blank"} is a web interface to play with synvert.
+[Synvert Playground]({{ site.playground_url }}/){:target="_blank"} is a web interface to play with synvert.
 
 [Node Playground](https://node-playground.synvert.net/){:target="_blank"} is a web interface to play with node query and node mutation.
 

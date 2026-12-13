@@ -22,4 +22,14 @@
   <link rel="stylesheet" href="{{ site.baseurl }}/css/simple.min.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/css/highlight.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/css/custom.css?bust={{ site.time | date: '%s' }}">
+  {% if site.cloudflare_web_analytics_token %}
+  <script type="module">
+    if (window.location.hostname === "synvert.net") {
+      const beacon = document.createElement("script");
+      beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      beacon.setAttribute("data-cf-beacon", JSON.stringify({ token: {{ site.cloudflare_web_analytics_token | jsonify }} }));
+      document.head.appendChild(beacon);
+    }
+  </script>
+  {% endif %}
 </head>

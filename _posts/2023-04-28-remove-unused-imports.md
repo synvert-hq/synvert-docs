@@ -65,7 +65,7 @@ The test has failed as expected.
         foo();
 ```
 
-Before we address the test failure, let's take a look at the AST node. To do this, we can visit the [Synvert Playground](https://playground.synvert.net/), select the "Generate AST" tab, copy and paste the input code, and click the "Generate AST" button. This will display the corresponding AST nodes, with the parser set to typescript by default.
+Before we address the test failure, let's take a look at the AST node. To do this, we can visit the [Synvert Playground]({{ site.playground_url }}/), select the "Generate AST" tab, copy and paste the input code, and click the "Generate AST" button. This will display the corresponding AST nodes, with the parser set to typescript by default.
 
 The `ImportDeclaration` node type includes an `ImportClause` which represents the default import, and its name is an `Identifier` node. Similarly, when we use the variable, it is also represented as an `Identifier` node.
 
