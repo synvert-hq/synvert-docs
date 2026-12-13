@@ -13,15 +13,18 @@ tagline:          'syntax + convert'
 description:      'write snippet code to rewrite your source code.'
 url:              https://synvert.net
 playground_url:   https://playground.synvert.net
+cloudflare_web_analytics_token: "3b8285753b8547d4bd081ac04c5f21a3"
 
 author:
   name:           'Synvert'
 
+# This file is both the local and the Cloudflare Pages build configuration, so
+# that a plain `jekyll build` (the Pages default) produces the production site.
 plugins:
   - jekyll-redirect-from
-  - jekyll-compress-images
 
 exclude:
   - Gemfile*
   - README.md
-  - _compress_images_cache.yml
+  - cloudflare/
+  - wrangler.jsonc
